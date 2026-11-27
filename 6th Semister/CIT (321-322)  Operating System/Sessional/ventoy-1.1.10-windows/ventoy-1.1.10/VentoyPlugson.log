@@ -1,0 +1,23 @@
+[2026/01/07 23:10:34] ====================== Ventoy Plugson =========================
+[2026/01/07 23:10:34] Current Directory <G:\My Drive\PSTU_Academic\6th Semister\CIT (321-322)  Operating System\Sessional\ventoy-1.1.10-windows\ventoy-1.1.10>
+[2026/01/07 23:10:34] Exe file path <G:\My Drive\PSTU_Academic\6th Semister\CIT (321-322)  Operating System\Sessional\ventoy-1.1.10-windows\ventoy-1.1.10\VentoyPlugson.exe>
+[2026/01/07 23:10:34] Current directory check OK.
+[2026/01/07 23:10:34] ===============================================
+[2026/01/07 23:10:34] ========= Ventoy Plugson 127.0.0.1:24681 =========
+[2026/01/07 23:10:34] ===============================================
+[2026/01/07 23:10:34] ventoy disk init ...
+[2026/01/07 23:10:34] Partition offset is NOT 1MB. This is NOT ventoy image partition (122683392)
+[2026/01/07 23:10:34] C: is NOT ventoy disk
+[2026/01/07 23:10:34] Invalid MBR Code 0
+[2026/01/07 23:10:34] GetVentoyVersion failed 183
+[2026/01/07 23:10:34] D: is NOT ventoy disk
+[2026/01/07 23:10:34] Partition offset is NOT 1MB. This is NOT ventoy image partition (333001523200)
+[2026/01/07 23:10:34] E: is NOT ventoy disk
+[2026/01/07 23:10:34] Partition offset is NOT 1MB. This is NOT ventoy image partition (666001997824)
+[2026/01/07 23:10:34] F: is NOT ventoy disk
+[2026/01/07 23:10:34] Partition offset is NOT 1MB. This is NOT ventoy image partition (0)
+[2026/01/07 23:10:34] G: is NOT ventoy disk
+[2026/01/07 23:10:34] xzlen:1018072 rawdata size:3594240
+[2026/01/07 23:10:34] Plugson buildtime 20230623 19:05:00
+[2026/01/07 23:10:34] Total extract 129 files from tar file.
+[2026/01/07 23:10:46] ventoy disk exit ...
